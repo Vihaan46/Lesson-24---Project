@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 24 - Project</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>Codingal project</h1>
+    <p id="day"></p>
+    <h2>Randomizer</h2>
+    <p>Here are some steps to create something similar to a randomizer for numbers.</p>
+    <ol>
+        <li>Create the skeleton of the webpage (<code>html</code> tags, <code>head</code> tags and <code>body</code> tags.)</li>
+        <li>Open a script tag</li>
+        <li>Add a function</li>
+        <li>Inside the function, create a variable</li>
+        <li>The value of the variable created in step 4 should be <code>Math.floor(Math.random()*10)</code> to ensure the value chosen is a whole number.</li>
+        <li>Use the <code>document.getElementbyId().innerhtml</code> for the output.</li>
+        <li>Close the script tag.</li>
+        <li>Add a paragraph element (<code>p</code>) with the id you have mentioned for the <code>document.getElementbyId().innerhtml</code></li>
+    </ol>
+    <p>Click the button below as an example of a randomizer.</p>
+    <div>
+        <button type="button" onclick="randomizer()">Generate Random Number</button>
+        <p id="random"></p>
+    </div>
+    <h2>Day</h2>
+    <p>Here are some steps to create something similar to an automatic day assigner.</p>
+    <ol>
+        <li>Create the skeleton of the webpage (<code>html</code> tags, <code>head</code> tags and <code>body</code> tags.)</li>
+        <li>Open the <code>Script</code> tag</li>
+        <li>Within the <code>script</code> tag, make a variable day without any "=" sign an values.</li>
+        <li>Make a <code>switch</code> keyboard with <code>(new Date().getDay())</code>
+            <ol>
+                <li>Make a case '0' and assign day to be Sunday.</li>
+                <li>Make a case '1' and assign day to be Monday.</li>
+                <li>Make a case '2' and assign day to be Tuesday.</li>
+                <li>Make a case '3' and assign day to be Wednessday.</li>
+                <li>Make a case '4' and assign day to be Thursday.</li>
+                <li>Make a case '5' and assign day to be Friday.</li>
+                <li>Make a case '6' and assign day to be Saturday.</li>
+            </ol>
+        </li>
+        <li>Add a paragraph element (<code>p</code>) with the id you have mentioned for the <code>document.getElementbyId().innerhtml</code></li>
+    </ol>
+    <p>The portion where "Today is" and then the actual day name is an example of this.</p>
+    <h2>Loops</h2>
+    <p>Here are some steps to create something similar to a loop.</p>
+    <ol>
+        <li>Create the skeleton of the webpage (<code>html</code> tags, <code>head</code> tags and <code>body</code> tags.)</li>
+        <li>Open the <code>Script</code> tag</li>
+        <li>assign a variable 'i' and make it 0</li>
+        <li>Create a <code>for</code> with the starting value separated by a semicolon, the condtion to which should remain true separated by a semicolon with the increement/decreement value.</li>
+        <li>Inside the <code>for</code> block, enter your statements.</li>
+        <li>Add a paragraph element (<code>p</code>) with the id you have mentioned for the <code>document.getElementbyId().innerhtml</code></li>
+    </ol>
+    <p>For example</p>
+    <p id="result"></p>
+</body>
+</html>
+<script src="index.js"></script>
